@@ -1,0 +1,1 @@
+SignSupport Authoring (c) 2016
