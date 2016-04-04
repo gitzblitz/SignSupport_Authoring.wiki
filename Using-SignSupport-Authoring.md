@@ -1,9 +1,36 @@
 The following instructions detail how to create lessons, units and courses using SignSupport Authoring
 # Create a course
-1. Locate the **Course Title** dropdown menu.
-  ![]()
-2. Click on the drown pointing arrow
-# Creating a Unit
+1. Locate the **Course Title** dropdown menu on the left hand panel of the **Create Units** window.
+  
+  ![](https://github.com/gitzblitz/SignSupport_Authoring/blob/master/create_course.png)
+
+2. Click on the drown pointing arrow -> **New Course**.
+3. Type in a title for your course.
+4. Click **Save Course** at the bottom of the left hand panel ![](https://github.com/gitzblitz/SignSupport_Authoring/blob/master/save_export_course.png)
+
+# Adding units to course
+1. Select a course from the **Course Title** dropdown.
+2. Check the box next to a Unit title in the **Other Units Created** list.
+   
+  ![](https://github.com/gitzblitz/SignSupport_Authoring/blob/master/course_panel.png)
+
+3. Click on **Save Course** button. The newly added unit will automatically move to the **Units in Course** list.
+
+# Removing unit from course
+1. Select course from **Course Title** dropdown.
+2. Check the box next to the Unit title in the **Units in Course** list.
+3. Click on **Save Course**
+
+>NOTE: The removed unit appears in the **Other Units Created** list. It is not deleted.
+
+# Exporting a course
+1. Select course from **Course Title** dropdown.
+2. Check to confirm that you are happy with the selected units and lessons in the course.
+3. Click on **export course** button ![](https://github.com/gitzblitz/SignSupport_Authoring/blob/master/save_export_course.png)
+
+  >NOTE: Exporting a course generates an XML file. The file is generated and stored in a folder in the SignSupport Authoring software
+
+# Creating a unit
 Follow the following steps to create a unit.
 
 1. On the open window look for the **Unit Title:** dropdown box 
